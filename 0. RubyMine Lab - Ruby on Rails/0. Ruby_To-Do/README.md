@@ -1,5 +1,7 @@
 # To-Do
 
+<img width="1028" height="759" alt="To-do" src="https://github.com/user-attachments/assets/d2a57c7f-eb30-4b25-a7b0-c0483d5f9fa0" />
+
 A to-do app for Windows with a desktop window (GUI) and a command line (CLI) that share the same task list. The CLI is built twice, once with Thor and once with dry-cli, so you can compare the two.
 
 Running from source requires Ruby 4.0 from RubyInstaller with the Devkit (MSYS2).
