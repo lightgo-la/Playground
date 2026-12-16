@@ -1,0 +1,11 @@
+# frozen_string_literal: true
+
+require "minitest/test_task"
+
+# 창 테스트는 따로 돌린다. 한 프로세스에 섞으면 CLI 테스트가 도는 동안 창이 멈춰
+# Windows가 "응답 없음"으로 보고, 그때 창이 닫히면 테스트 전체가 죽는다.
+Minitest::TestTask.create(:test_cli) { |task| task.test_globs = FileList["test/test_*.rb"].exclude("test/test_gui.rb").to_a }
+Minitest::TestTask.create(:test_gui) { |task| task.test_globs = ["test/test_gui.rb"] }
+
+task test: %i[test_cli test_gui]
+task default: :test

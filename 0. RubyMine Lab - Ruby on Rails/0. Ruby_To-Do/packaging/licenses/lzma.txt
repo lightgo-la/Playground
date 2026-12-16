@@ -1,0 +1,2 @@
+The LZMA decoder (LzmaDec.c, LzmaDec.h and related files) in the launcher is from the LZMA SDK.
+LzmaDec.c: Igor Pavlov : Public domain

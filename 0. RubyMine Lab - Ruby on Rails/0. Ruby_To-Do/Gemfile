@@ -1,0 +1,18 @@
+# frozen_string_literal: true
+
+source "https://rubygems.org"
+
+gem "thor", "1.5.0"
+gem "tty-prompt", "0.23.1"
+gem "tty-table", "0.12.0"
+gem "dry-cli", "1.4.1"
+gem "tk", "0.6.0"
+
+# Ruby 4.0부터 fiddle은 기본 젬이 아니다. Windows에서 tty-prompt(tty-reader)와
+# tty-screen이 fiddle을 쓰므로, 없으면 프롬프트가 LoadError로 죽는다.
+gem "fiddle", platforms: :windows
+
+group :development, :test do
+  gem "minitest"
+  gem "rake"
+end
