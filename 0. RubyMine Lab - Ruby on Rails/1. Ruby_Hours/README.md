@@ -1,3 +1,5 @@
+<img width="1462" height="1056" alt="Window Seat" src="https://github.com/user-attachments/assets/27418b84-6c5a-45a5-9de2-caa5d7a00c76" />
+
 # Hours
 
 A one-page coffee shop site. The view through the shop window follows the
