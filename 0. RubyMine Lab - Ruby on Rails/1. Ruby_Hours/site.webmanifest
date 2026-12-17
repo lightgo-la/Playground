@@ -1,0 +1,12 @@
+{
+  "short_name": "Hours",
+  "name": "Hours",
+  "icons": [{
+    "src": "icon.png",
+    "type": "image/png",
+    "sizes": "192x192"
+  }],
+  "start_url": "/?utm_source=homescreen",
+  "background_color": "#5e1a25",
+  "theme_color": "#5e1a25"
+}

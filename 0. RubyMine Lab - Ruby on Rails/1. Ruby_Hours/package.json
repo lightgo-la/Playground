@@ -1,0 +1,26 @@
+{
+  "name": "hours",
+  "version": "1.0.0",
+  "description": "A coffee shop page whose window follows the time of day",
+  "private": true,
+  "keywords": [
+    "coffee",
+    "cafe",
+    "landing-page",
+    "svg"
+  ],
+  "license": "Apache-2.0",
+  "author": "yhlee",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "webpack serve --open --config webpack.config.dev.js",
+    "build": "webpack --config webpack.config.prod.js"
+  },
+  "devDependencies": {
+    "copy-webpack-plugin": "^14.0.0",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.4.1",
+    "webpack-merge": "^6.0.1"
+  }
+}

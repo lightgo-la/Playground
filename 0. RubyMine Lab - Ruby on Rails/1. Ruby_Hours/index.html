@@ -1,0 +1,220 @@
+<!doctype html>
+<!--
+  Copyright 2026 yhlee
+  SPDX-License-Identifier: Apache-2.0
+-->
+<html lang="en" data-time="afternoon">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hours</title>
+  <meta name="description" content="A coffee shop page whose window follows the time of day.">
+  <meta property="og:title" content="Hours">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#5e1a25">
+</head>
+
+<body>
+
+  <main class="room">
+
+    <div class="lamps" aria-hidden="true">
+      <span class="lamp"></span>
+      <span class="lamp"></span>
+      <span class="lamp"></span>
+    </div>
+
+    <div class="wall">
+
+      <section class="window" aria-label="Welcome">
+        <svg class="street" viewBox="0 0 800 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop class="sky-top" offset="0.35" />
+              <stop class="sky-low" offset="0.85" />
+            </linearGradient>
+          </defs>
+          <rect x="-800" y="-900" width="2400" height="1000" class="sky-fill" />
+          <rect x="-800" y="0" width="2400" height="600" fill="url(#sky)" />
+
+          <!-- Rooftops further away -->
+          <path class="far" d="M-800 600V372h90v-34h120v52h150v-70h86v44h140v-30h110v52h90v-58l60-34 60 34v36h110v-52h130v40h96v-66h70v58h140v-28h120v46h120v-60h140v68h168v190z" />
+
+          <!-- Shops across the street -->
+          <g>
+            <rect x="-240" y="392" width="250" height="180" fill="#c98d6f" />
+            <rect x="10" y="356" width="196" height="216" fill="#e0b98c" />
+            <rect x="206" y="404" width="214" height="168" fill="#8fa7a0" />
+            <rect x="420" y="344" width="180" height="228" fill="#b5604f" />
+            <rect x="600" y="388" width="220" height="184" fill="#d9c9a3" />
+            <rect x="820" y="368" width="260" height="204" fill="#8fa7a0" />
+            <path d="M2 356h212v-10H2zM412 344h196v-10H412zM198 404h230v-9H198zM592 388h236v-9H592z" fill="#3b2a26" />
+          </g>
+          <g class="panes">
+            <path d="M34 378h34v46H34zM90 378h34v46H90zM146 378h34v46h-34zM232 424h44v34h-44zM292 424h44v34h-44zM352 424h44v34h-44zM442 366h30v44h-30zM494 366h30v44h-30zM546 366h30v44h-30zM628 410h40v38h-40zM690 410h40v38h-40zM752 410h40v38h-40z" />
+            <path d="M28 486h120v70H28zM224 494h126v62H224zM438 482h104v74H438zM622 490h124v66H622z" />
+          </g>
+          <g fill="#3b2a26">
+            <path d="M160 486h32v86h-32zM364 494h34v78h-34zM556 482h30v90h-30zM762 490h34v82h-34z" />
+          </g>
+          <!-- Awnings -->
+          <path d="M18 462h180l10 26H8z" fill="#5e1a25" />
+          <path d="M50 462h26l-3 26H43zM104 462h26v26h-27zM158 462h22l8 26h-27z" fill="#f4efe3" />
+          <path d="M430 458h162l10 26H420z" fill="#efc65a" />
+          <path d="M458 458h24l-3 26h-27zM510 458h24l1 26h-26zM562 458h20l7 26h-25z" fill="#f4efe3" />
+
+          <!-- Pavement and road -->
+          <rect x="-800" y="572" width="2400" height="12" fill="#cfc7b6" />
+          <rect x="-800" y="584" width="2400" height="40" fill="#6d6a6b" />
+
+          <path class="dusk" d="M-240 392H10V356H2V346H214V356H206V395H420V344H412V334H608V344H600V379H820V368H1080V572H1600V624H-800V572H-240z" />
+
+          <!-- Light in the shop windows sits above the dusk tint so it can glow -->
+          <g class="glow-panes">
+            <path d="M90 378h34v46H90zM232 424h44v34h-44zM352 424h44v34h-44zM494 366h30v44h-30zM546 366h30v44h-30zM690 410h40v38h-40z" />
+            <path d="M28 490h120v66H28zM438 486h104v70H438zM622 490h124v66H622z" />
+          </g>
+
+          <!-- Street tree -->
+          <g>
+            <path d="M326 572h10l-2-118h-6z" fill="#3b2a26" />
+            <path class="leaves" d="M331 352c30-6 54 14 52 40 20 12 18 46-8 54-14 18-48 20-62 4-26 4-46-18-38-40-14-24 4-52 30-50 6-6 16-8 26-8z" />
+          </g>
+        </svg>
+
+        <div class="lettering">
+          <h1>Hours</h1>
+          <p class="tagline">Coffee, and somewhere to look out from.</p>
+          <p class="status" id="status" hidden></p>
+        </div>
+
+        <fieldset class="sill">
+          <legend class="visually-hidden">Time of day outside the window</legend>
+          <label><input type="radio" name="time" value="now" checked><span>Now</span></label>
+          <label><input type="radio" name="time" value="morning"><span>Morning</span></label>
+          <label><input type="radio" name="time" value="afternoon"><span>Day</span></label>
+          <label><input type="radio" name="time" value="evening"><span>Evening</span></label>
+          <label><input type="radio" name="time" value="night"><span>Night</span></label>
+        </fieldset>
+      </section>
+
+      <!--
+        To change a drink, edit its row.
+        data-layers: colour and fill height in percent, from the bottom of the glass up.
+        data-note:   what is in it, shown on the ticket.
+        data-iced:   adds ice and removes the steam.
+      -->
+      <section class="board" aria-labelledby="menu-title">
+        <h2 id="menu-title">Menu</h2>
+        <p class="hint">Pick one and it lands on your table.</p>
+
+        <fieldset>
+          <legend>Coffee</legend>
+          <label class="drink">
+            <input type="radio" name="drink" value="espresso" data-layers="#2b140c 20, #2b140c 20, #a9673a 25" data-note="A double shot, served short.">
+            <span class="name">Espresso</span><span class="price">₩3,500</span>
+          </label>
+          <label class="drink">
+            <input type="radio" name="drink" value="long-black" data-layers="#3a1c10 70, #4a2515 80, #a9673a 84" data-note="Hot water, then a double shot on top.">
+            <span class="name">Long black</span><span class="price">₩4,000</span>
+          </label>
+          <label class="drink">
+            <input type="radio" name="drink" value="flat-white" data-layers="#6b3a20 24, #c1926a 80, #fbf5e9 87" data-note="Double shot, steamed milk, a thin layer of foam." checked>
+            <span class="name">Flat white</span><span class="price">₩4,800</span>
+          </label>
+          <label class="drink">
+            <input type="radio" name="drink" value="cappuccino" data-layers="#5a2f1a 28, #c1926a 58, #fbf5e9 94" data-note="Equal parts espresso, milk and foam.">
+            <span class="name">Cappuccino</span><span class="price">₩4,800</span>
+          </label>
+          <label class="drink">
+            <input type="radio" name="drink" value="mocha" data-layers="#3b1a12 22, #8a5738 80, #fbf5e9 92" data-note="Dark chocolate, espresso and steamed milk.">
+            <span class="name">Mocha</span><span class="price">₩5,300</span>
+          </label>
+          <label class="drink">
+            <input type="radio" name="drink" value="iced-latte" data-layers="#f2e6d2 52, #b98558 70, #4a2515 88" data-note="Cold milk and ice, espresso poured over." data-iced>
+            <span class="name">Iced latte</span><span class="price">₩5,300</span>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Not coffee</legend>
+          <label class="drink">
+            <input type="radio" name="drink" value="matcha" data-layers="#f2e6d2 34, #a9bb6c 72, #7c9440 88" data-note="Whisked matcha over warm milk.">
+            <span class="name">Matcha latte</span><span class="price">₩5,500</span>
+          </label>
+          <label class="drink">
+            <input type="radio" name="drink" value="chocolate" data-layers="#4a2417 40, #6d3a25 80, #fbf5e9 93" data-note="Melted dark chocolate and steamed milk.">
+            <span class="name">Hot chocolate</span><span class="price">₩5,000</span>
+          </label>
+          <label class="drink">
+            <input type="radio" name="drink" value="lemon-tea" data-layers="#f0cf6a 22, #d99a3e 64, #b8672a 88" data-note="Black tea, lemon syrup and ice." data-iced>
+            <span class="name">Iced lemon tea</span><span class="price">₩5,000</span>
+          </label>
+        </fieldset>
+      </section>
+
+    </div>
+
+    <div class="table">
+      <svg class="glass" id="glass" viewBox="0 -56 160 246" aria-hidden="true">
+        <defs>
+          <clipPath id="inside"><path d="M33 22h94l-9 134q-1 8-9 8H51q-8 0-9-8z" /></clipPath>
+        </defs>
+        <ellipse cx="80" cy="172" rx="74" ry="13" fill="#000" opacity=".25" />
+        <ellipse cx="80" cy="168" rx="72" ry="12" fill="#f4efe3" />
+        <ellipse cx="80" cy="166" rx="46" ry="6" fill="#d8d0bf" />
+        <path d="M27 14h106l-11 146q-1 8-9 8H47q-8 0-9-8z" fill="#fff" opacity=".4" />
+        <g clip-path="url(#inside)">
+          <rect class="layer" x="28" y="22" width="104" height="142" style="fill:#fbf5e9;transform:scaleY(.87)" />
+          <rect class="layer" x="28" y="22" width="104" height="142" style="fill:#c1926a;transform:scaleY(.8)" />
+          <rect class="layer" x="28" y="22" width="104" height="142" style="fill:#6b3a20;transform:scaleY(.24)" />
+          <g class="ice" fill="#fff" stroke="#fff" stroke-opacity=".7">
+            <rect x="46" y="44" width="28" height="28" rx="5" transform="rotate(-14 60 58)" />
+            <rect x="82" y="40" width="30" height="30" rx="5" transform="rotate(18 97 55)" />
+            <rect x="62" y="76" width="27" height="27" rx="5" transform="rotate(8 75 89)" />
+          </g>
+        </g>
+        <path d="M27 14h106l-11 146q-1 8-9 8H47q-8 0-9-8z" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2.5" />
+        <path d="M42 34l7 108" stroke="#fff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round" />
+        <g class="steam" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">
+          <path d="M62 4c-10-14 10-22 0-38" />
+          <path d="M84 2c-10-16 12-26 0-46" />
+          <path d="M106 4c-9-13 9-21 0-34" />
+        </g>
+      </svg>
+
+      <div class="ticket" aria-live="polite">
+        <p class="ticket-name"><span id="ticket-name">Flat white</span> <span id="ticket-price">₩4,800</span></p>
+        <p id="ticket-note">Double shot, steamed milk, a thin layer of foam.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="visit">
+    <section>
+      <h2>Opening hours</h2>
+      <!-- data-days uses 0 for Sunday to 6 for Saturday. The open sign reads these values. -->
+      <dl id="hours">
+        <div data-days="1 2 3 4 5" data-open="07:30" data-close="20:00"><dt>Monday to Friday</dt><dd>07:30 – 20:00</dd></div>
+        <div data-days="0 6" data-open="09:00" data-close="21:00"><dt>Saturday and Sunday</dt><dd>09:00 – 21:00</dd></div>
+      </dl>
+    </section>
+    <section>
+      <h2>Find us</h2>
+      <address>12 Corner Street<br>Ground floor, the one with the big window</address>
+    </section>
+  </footer>
+
+  <script src="js/app.js"></script>
+
+</body>
+
+</html>
