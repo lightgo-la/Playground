@@ -1,0 +1,24 @@
+# Version control and editor files
+/.git/
+/.gitignore
+/.idea
+
+# Secrets and local settings
+/.env*
+/.bundle
+/config/*.key
+/config/credentials/*.key
+
+# Logs, temporary files, databases and compiled assets
+/log/*
+!/log/.keep
+/tmp/*
+!/tmp/.keep
+/storage/*
+!/storage/.keep
+/public/assets
+
+# Not needed to run the app
+/spec
+/.dockerignore
+/Dockerfile*

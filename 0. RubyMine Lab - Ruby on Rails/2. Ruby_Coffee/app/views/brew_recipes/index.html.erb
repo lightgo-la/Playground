@@ -1,0 +1,37 @@
+<% content_for :title, "Brew recipes" %>
+
+<div class="heading">
+  <h1>Brew recipes</h1>
+  <%= link_to "New recipe", new_brew_recipe_path, class: "button" %>
+</div>
+
+<% if @recipes.any? %>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Recipe</th>
+        <th scope="col">Method</th>
+        <th scope="col" class="num">Coffee to water</th>
+        <th scope="col" class="num">Water temp</th>
+        <th scope="col" class="num">Brew time</th>
+        <th scope="col">Grind</th>
+        <th scope="col"><span class="visually-hidden">Actions</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      <% @recipes.each do |recipe| %>
+        <tr>
+          <th scope="row"><%= recipe.name %></th>
+          <td data-label="Method"><%= brew_method_name(recipe.brew_method) %></td>
+          <td class="num strong" data-label="Ratio">1:<%= compact_number(recipe.water_to_coffee_ratio) %></td>
+          <td class="num" data-label="Water temp"><%= compact_number(recipe.water_temp_celsius) %>°C</td>
+          <td class="num" data-label="Brew time"><%= brew_time(recipe.brew_time_sec) %></td>
+          <td data-label="Grind"><%= recipe.grind_size.humanize %></td>
+          <td class="actions"><%= link_to "Edit", edit_brew_recipe_path(recipe), aria: { label: "Edit #{recipe.name}" } %></td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+<% else %>
+  <p class="empty">No recipes yet. Save the brew settings you use most.</p>
+<% end %>

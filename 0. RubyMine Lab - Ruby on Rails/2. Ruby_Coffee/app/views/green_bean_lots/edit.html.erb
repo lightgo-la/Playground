@@ -1,0 +1,12 @@
+<% content_for :title, "Edit green beans" %>
+
+<h1>Edit green beans</h1>
+<%= render "form", lot: @lot %>
+
+<div class="remove">
+  <% if @lot.roasting_batches.exists? %>
+    <p class="muted">These green beans have recorded roasts and cannot be deleted.</p>
+  <% else %>
+    <%= button_to "Delete green beans", @lot, method: :delete, class: "danger", form: { data: { turbo_confirm: "Delete these green beans? This cannot be undone." } } %>
+  <% end %>
+</div>

@@ -1,0 +1,34 @@
+<% content_for :title, "Roasts" %>
+
+<div class="heading">
+  <h1>Roasts</h1>
+  <%= link_to "Record roast", new_roasting_batch_path, class: "button" %>
+</div>
+
+<% if @resting_batches.none? && @ready_batches.none? && @page == 1 %>
+  <p class="empty">No roasts recorded yet.</p>
+<% else %>
+  <section>
+    <h2>Ready to ship</h2>
+    <% if @ready_batches.any? %>
+      <%= render "table", batches: @ready_batches %>
+    <% else %>
+      <p class="muted">No batches have finished degassing.</p>
+    <% end %>
+    <% if @page > 1 || @older %>
+      <nav class="pages" aria-label="Pages">
+        <%= link_to "Newer", roasting_batches_path(page: @page - 1), rel: "prev" if @page > 1 %>
+        <%= link_to "Older", roasting_batches_path(page: @page + 1), rel: "next" if @older %>
+      </nav>
+    <% end %>
+  </section>
+
+  <section>
+    <h2>Degassing</h2>
+    <% if @resting_batches.any? %>
+      <%= render "table", batches: @resting_batches %>
+    <% else %>
+      <p class="muted">No batches are degassing.</p>
+    <% end %>
+  </section>
+<% end %>

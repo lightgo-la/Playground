@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title><%= [ content_for(:title), "Coffee Roastery" ].compact_blank.join(" · ") %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="application-name" content="Coffee Roastery">
+    <meta name="theme-color" content="#1f3d2b">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+
+    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+  </head>
+
+  <body>
+    <header class="masthead">
+      <%= link_to "Coffee Roastery", root_path, class: "brand" %>
+      <% if authenticated? %>
+        <nav aria-label="Main">
+          <%= nav_link "Green beans", green_bean_lots_path, "green_bean_lots" %>
+          <%= nav_link "Roasts", roasting_batches_path, "roasting_batches" %>
+          <%= nav_link "Brew recipes", brew_recipes_path, "brew_recipes" %>
+        </nav>
+        <div class="account">
+          <span><%= Current.user.email_address %></span>
+          <%= button_to "Sign out", session_path, method: :delete %>
+        </div>
+      <% end %>
+    </header>
+
+    <main>
+      <%= tag.p(flash[:alert], class: "flash alert", role: "alert") if flash[:alert] %>
+      <%= tag.p(flash[:notice], class: "flash notice", role: "status") if flash[:notice] %>
+      <%= yield %>
+    </main>
+  </body>
+</html>

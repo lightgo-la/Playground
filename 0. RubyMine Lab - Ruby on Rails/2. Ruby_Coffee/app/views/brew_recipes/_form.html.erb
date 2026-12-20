@@ -1,0 +1,41 @@
+<%= form_with model: recipe, builder: FieldFormBuilder, class: "form",
+      data: { controller: "brew-rules", brew_rules_ranges_value: brew_rule_texts } do |form| %>
+  <%= form.field :name do |attrs| %>
+    <%= form.text_field :name, required: true, maxlength: 100, autofocus: true, autocomplete: "off", **attrs %>
+  <% end %>
+
+  <div class="columns">
+    <%= form.field :brew_method do |attrs| %>
+      <%= form.select :brew_method, brew_method_options, { prompt: "Choose a method" }, required: true, data: { brew_rules_target: "method", action: "brew-rules#update" }, **attrs %>
+    <% end %>
+    <%= form.field :grind_size do |attrs| %>
+      <%= form.select :grind_size, grind_size_options, { prompt: "Choose a grind size" }, required: true, **attrs %>
+    <% end %>
+  </div>
+
+  <div class="columns three">
+    <div>
+      <%= form.field :water_to_coffee_ratio, prefix: "1 :" do |attrs| %>
+        <%= form.number_field :water_to_coffee_ratio, required: true, min: 0, step: 0.01, **attrs %>
+      <% end %>
+      <%= rule_hint(recipe, :water_to_coffee_ratio) %>
+    </div>
+    <div>
+      <%= form.field :water_temp_celsius, unit: "°C" do |attrs| %>
+        <%= form.number_field :water_temp_celsius, required: true, min: 0, max: 100, step: 0.1, **attrs %>
+      <% end %>
+      <%= rule_hint(recipe, :water_temp_celsius) %>
+    </div>
+    <div>
+      <%= form.field :brew_time_sec, unit: "sec" do |attrs| %>
+        <%= form.number_field :brew_time_sec, required: true, min: 1, step: 1, **attrs %>
+      <% end %>
+      <%= rule_hint(recipe, :brew_time_sec) %>
+    </div>
+  </div>
+
+  <div class="buttons">
+    <%= form.submit "Save", class: "button" %>
+    <%= link_to "Cancel", brew_recipes_path %>
+  </div>
+<% end %>

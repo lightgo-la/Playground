@@ -1,0 +1,74 @@
+<% content_for :title, "Record roast" %>
+
+<h1>Record roast</h1>
+
+<% if @lots.none? %>
+  <p class="empty">There are no green beans in stock to roast. <%= link_to "Add green beans first", new_green_bean_lot_path %>.</p>
+<% else %>
+  <%= form_with model: @form, url: roasting_batches_path, builder: FieldFormBuilder, class: "roasting",
+        data: { controller: "roast-preview", action: "input->roast-preview#update", roast_preview_min_value: scale_range.begin, roast_preview_max_value: scale_range.end } do |form| %>
+    <div class="form">
+      <% if @form.errors.include?(:base) %>
+        <p class="flash alert" role="alert"><%= @form.errors[:base].join(" ") %></p>
+      <% end %>
+
+      <div class="columns wide-first">
+        <%= form.field :green_bean_lot_id do |attrs| %>
+          <%= form.select :green_bean_lot_id, lot_options(@lots, @form.green_bean_lot_id), { prompt: "Choose green beans" }, required: true, data: { roast_preview_target: "lot" }, **attrs %>
+        <% end %>
+        <%= form.field :target_weight_kg, unit: "kg" do |attrs| %>
+          <%= form.number_field :target_weight_kg, required: true, min: 0.001, step: 0.001, data: { roast_preview_target: "weight" }, **attrs %>
+        <% end %>
+      </div>
+
+      <fieldset class="scale">
+        <legend>Roast level and drop temperature range</legend>
+        <div class="track">
+          <% RoastProfile::LEVELS.each do |key, level| %>
+            <label class="band band-<%= key %>" style="--span: <%= level.drop_temp_range.size - 1 %>">
+              <span class="band-name">
+                <%= form.radio_button :roast_level, key, required: true, data: {
+                      roast_preview_target: "level", name: level.label, min: level.drop_temp_range.begin, max: level.drop_temp_range.end,
+                      loss: level.moisture_loss_rate, days: level.degassing_days } %>
+                <%= level.label %>
+              </span>
+              <span><%= range_text(level.drop_temp_range) %>°C</span>
+              <span><%= (level.moisture_loss_rate * 100).round %>% loss</span>
+              <span>Degas <%= pluralize(level.degassing_days, "day") %></span>
+            </label>
+          <% end %>
+          <span class="needle" data-roast-preview-target="needle" hidden></span>
+        </div>
+        <%= form.error :roast_level %>
+      </fieldset>
+
+      <div class="columns">
+        <%= form.field :drop_temp_celsius, unit: "°C" do |attrs| %>
+          <%= form.number_field :drop_temp_celsius, required: true, step: 0.1, data: { roast_preview_target: "temperature" }, **attrs %>
+        <% end %>
+        <%= form.field :development_time_ratio, unit: "%", hint: "DTR: share of the roast after first crack" do |attrs| %>
+          <%= form.number_field :development_time_ratio, required: true, min: 0, max: 100, step: 0.1, **attrs %>
+        <% end %>
+      </div>
+
+      <%= form.field :roasted_at do |attrs| %>
+        <%= form.datetime_local_field :roasted_at, required: true, include_seconds: false, data: { roast_preview_target: "roastedAt" }, **attrs %>
+      <% end %>
+    </div>
+
+    <aside class="preview">
+      <h2>Expected result</h2>
+      <dl aria-live="polite">
+        <dt>Yield</dt>
+        <dd class="lead" data-roast-preview-target="yield">–</dd>
+        <dt>Stock after roast</dt>
+        <dd data-roast-preview-target="stock">–</dd>
+        <dt>Degassed</dt>
+        <dd data-roast-preview-target="degassedAt">–</dd>
+      </dl>
+      <p class="warning" role="status" data-roast-preview-target="warning" hidden></p>
+      <%= form.submit "Record roast", class: "button" %>
+      <%= link_to "Cancel", roasting_batches_path %>
+    </aside>
+  <% end %>
+<% end %>

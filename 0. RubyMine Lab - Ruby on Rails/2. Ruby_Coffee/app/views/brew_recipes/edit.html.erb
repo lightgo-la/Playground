@@ -1,0 +1,8 @@
+<% content_for :title, "Edit recipe" %>
+
+<h1>Edit recipe</h1>
+<%= render "form", recipe: @recipe %>
+
+<div class="remove">
+  <%= button_to "Delete recipe", @recipe, method: :delete, class: "danger", form: { data: { turbo_confirm: "Delete this recipe? This cannot be undone." } } %>
+</div>

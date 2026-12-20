@@ -1,0 +1,21 @@
+<%= form_with model: lot, builder: FieldFormBuilder, class: "form" do |form| %>
+  <%= form.hidden_field :lock_version if lot.persisted? %>
+
+  <%= form.field :origin_name do |attrs| %>
+    <%= form.text_field :origin_name, required: true, maxlength: 100, autofocus: true, autocomplete: "off", placeholder: "e.g. Ethiopia Washed G1", **attrs %>
+  <% end %>
+
+  <div class="columns">
+    <%= form.field :remaining_weight_kg, unit: "kg" do |attrs| %>
+      <%= form.number_field :remaining_weight_kg, required: true, min: 0, max: GreenBeanLot::MAX_WEIGHT_KG, step: 0.001, value: lot.remaining_weight_kg && number_with_precision(lot.remaining_weight_kg, precision: 3, strip_insignificant_zeros: true), **attrs %>
+    <% end %>
+    <%= form.field :cupping_score, hint: "0 to 100, leave blank if not scored" do |attrs| %>
+      <%= form.number_field :cupping_score, min: 0, max: 100, step: 0.01, **attrs %>
+    <% end %>
+  </div>
+
+  <div class="buttons">
+    <%= form.submit lot.persisted? ? "Save" : "Add green beans", class: "button" %>
+    <%= link_to "Cancel", green_bean_lots_path %>
+  </div>
+<% end %>

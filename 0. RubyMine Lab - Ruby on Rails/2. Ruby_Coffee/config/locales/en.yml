@@ -1,0 +1,24 @@
+en:
+  brew_methods:
+    espresso: Espresso
+    v60_pourover: Pour-over
+  errors:
+    messages:
+      inclusion: must be chosen from the list
+  time:
+    formats:
+      minute: "%a, %b %-d, %H:%M"
+  activerecord:
+    attributes:
+      green_bean_lot:
+        remaining_weight_kg: Stock
+      brew_recipe:
+        water_to_coffee_ratio: Brew ratio
+        water_temp_celsius: Water temperature
+        brew_time_sec: Brew time
+  activemodel:
+    attributes:
+      roasting_form:
+        green_bean_lot_id: Green beans
+        target_weight_kg: Input weight
+        drop_temp_celsius: Drop temperature

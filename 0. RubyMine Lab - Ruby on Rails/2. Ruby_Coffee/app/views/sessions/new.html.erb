@@ -1,0 +1,14 @@
+<% content_for :title, "Sign in" %>
+
+<h1>Sign in</h1>
+
+<%= form_with url: session_path, builder: FieldFormBuilder, class: "form narrow" do |form| %>
+  <%= form.field :email_address do |attrs| %>
+    <%= form.email_field :email_address, required: true, autofocus: true, autocomplete: "username", **attrs %>
+  <% end %>
+  <%= form.field :password do |attrs| %>
+    <%= form.password_field :password, required: true, autocomplete: "current-password", maxlength: 72, **attrs %>
+  <% end %>
+
+  <div class="buttons"><%= form.submit "Sign in", class: "button" %></div>
+<% end %>

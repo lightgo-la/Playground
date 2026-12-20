@@ -1,0 +1,41 @@
+<% content_for :title, "Green beans" %>
+
+<div class="heading">
+  <div>
+    <h1>Green beans</h1>
+    <% if @lots.any? %>
+      <p class="muted"><%= pluralize(@lots.size, "lot") %>, <%= kg(@lots.sum(&:remaining_weight_kg)) %> in total</p>
+    <% end %>
+  </div>
+  <%= link_to "Add green beans", new_green_bean_lot_path, class: "button" %>
+</div>
+
+<% if @lots.any? %>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Origin</th>
+        <th scope="col" class="num">Cupping score</th>
+        <th scope="col" class="num">Stock</th>
+        <th scope="col"><span class="visually-hidden">Actions</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      <% @lots.each do |lot| %>
+        <tr>
+          <th scope="row"><%= lot.origin_name %></th>
+          <td class="num" data-label="Cupping score"><%= lot.cupping_score ? compact_number(lot.cupping_score) : "None" %></td>
+          <td class="num strong" data-label="Stock"><%= kg(lot.remaining_weight_kg) %></td>
+          <td class="actions">
+            <% if lot.remaining_weight_kg.positive? %>
+              <%= link_to "Roast", new_roasting_batch_path(green_bean_lot_id: lot), aria: { label: "Roast #{lot.origin_name}" } %>
+            <% end %>
+            <%= link_to "Edit", edit_green_bean_lot_path(lot), aria: { label: "Edit #{lot.origin_name}" } %>
+          </td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+<% else %>
+  <p class="empty">No green beans yet. Add some to start recording roasts.</p>
+<% end %>

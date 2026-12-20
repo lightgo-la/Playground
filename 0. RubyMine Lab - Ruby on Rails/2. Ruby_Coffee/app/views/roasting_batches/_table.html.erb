@@ -1,0 +1,36 @@
+<table class="batches">
+  <thead>
+    <tr>
+      <th scope="col">Origin</th>
+      <th scope="col">Roast</th>
+      <th scope="col" class="num">Input</th>
+      <th scope="col" class="num">Yield</th>
+      <th scope="col" class="num">Drop temp</th>
+      <th scope="col" class="num">DTR</th>
+      <th scope="col">Roasted</th>
+      <th scope="col">Degassed</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% batches.each do |batch| %>
+      <tr>
+        <th scope="row"><%= batch.green_bean_lot.origin_name %></th>
+        <td data-label="Roast"><%= roast_label(batch) %></td>
+        <td class="num" data-label="Input"><%= kg(batch.input_weight_kg) %></td>
+        <td class="num strong" data-label="Yield"><%= kg(batch.yield_weight_kg) %></td>
+        <td class="num" data-label="Drop temp"><%= compact_number(batch.drop_temp_celsius) %>°C</td>
+        <td class="num" data-label="DTR"><%= compact_number(batch.development_time_ratio) %>%</td>
+        <td data-label="Roasted"><%= l(batch.roasted_at, format: :minute) %></td>
+        <td data-label="Degassed">
+          <%= l(batch.degassed_at, format: :minute) %>
+          <% unless batch.degassed? %>
+            <span class="rest">
+              <progress max="100" value="<%= degassing_percent(batch) %>" aria-label="Degassing progress"></progress>
+              <%= distance_of_time_in_words_to_now(batch.degassed_at) %> left
+            </span>
+          <% end %>
+        </td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
