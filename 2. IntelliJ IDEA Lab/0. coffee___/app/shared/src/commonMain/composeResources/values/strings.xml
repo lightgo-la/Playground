@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Coffee Guide</string>
+    <string name="tab_brew">Brew</string>
+    <string name="tab_uses">Use</string>
+    <string name="back_to_list">← All methods</string>
+
+    <string name="grind">Grind</string>
+    <string name="temperature">Water temp.</string>
+    <string name="time">Time</string>
+    <string name="amount">Amount</string>
+    <string name="coffee">Coffee</string>
+    <string name="water">Water</string>
+    <string name="espresso_yield">Espresso in the cup</string>
+    <string name="grams">%1$d g</string>
+    <string name="millilitres">%1$d ml</string>
+    <string name="mild">Mild</string>
+    <string name="regular">Regular</string>
+    <string name="strong">Strong</string>
+
+    <string name="get_ready">Get ready</string>
+    <string name="with_timer">Brew with the timer</string>
+    <string name="finish_up">Finish up</string>
+    <string name="steps">Steps</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="reset">Reset</string>
+    <string name="timer_done">Done</string>
+    <string name="step_alerts">Sound at each step</string>
+    <string name="up_to">to %1$s</string>
+
+    <string name="drip_bag">Drip bag</string>
+    <string name="drip_bag_summary">Just a cup and hot water. The easiest place to start.</string>
+    <string name="drip_bag_grind">Already ground</string>
+    <string name="drip_bag_temperature">90–93 °C</string>
+    <string name="drip_bag_time">2 min</string>
+    <string-array name="drip_bag_prep">
+        <item>Tear the bag open along the line and hook it over the cup.</item>
+        <item>Shake it gently so the grounds lie flat.</item>
+    </string-array>
+    <string name="drip_bag_bloom">Wet all the grounds and wait.</string>
+    <string name="drip_bag_pour_1">Pour slowly into the middle.</string>
+    <string name="drip_bag_pour_2">Let it drop a little, then pour the rest.</string>
+    <string name="drip_bag_drain">Let it drain.</string>
+    <string-array name="drip_bag_finish">
+        <item>Lift the bag out as soon as it drains. Left sitting in the coffee, it turns harsh.</item>
+    </string-array>
+
+    <string name="pour_over">Pour over</string>
+    <string name="pour_over_summary">Clean and aromatic. Pour in stages through a paper filter.</string>
+    <string name="pour_over_grind">Medium-fine, like table salt</string>
+    <string name="pour_over_temperature">92–94 °C</string>
+    <string name="pour_over_time">3 min</string>
+    <string-array name="pour_over_prep">
+        <item>Fold the filter into the dripper, rinse it with hot water, and throw that water away.</item>
+        <item>Add the ground coffee and level it.</item>
+        <item>Put the server and dripper on a scale and set it to zero.</item>
+    </string-array>
+    <string name="pour_over_bloom">Bloom: wet all the grounds and wait for them to swell.</string>
+    <string name="pour_over_pour_1">Pour in slow circles from the middle outwards.</string>
+    <string name="pour_over_pour_2">Pour the rest the same way.</string>
+    <string name="pour_over_drain">Let it drain.</string>
+    <string-array name="pour_over_finish">
+        <item>Remove the dripper and swirl the server to mix the coffee.</item>
+    </string-array>
+
+    <string name="french_press">French press</string>
+    <string name="french_press_summary">Full-bodied and forgiving. Steep, press, pour.</string>
+    <string name="french_press_grind">Coarse, like sea salt</string>
+    <string name="french_press_temperature">93–96 °C</string>
+    <string name="french_press_time">4 min 30 s</string>
+    <string-array name="french_press_prep">
+        <item>Warm the press with hot water, then empty it.</item>
+        <item>Add the ground coffee and set the scale to zero.</item>
+    </string-array>
+    <string name="french_press_pour">Pour in all the water and stir gently.</string>
+    <string name="french_press_steep">Put the lid on with the plunger up and wait.</string>
+    <string name="french_press_press">Press the plunger down slowly.</string>
+    <string-array name="french_press_finish">
+        <item>Pour it all out right away. Coffee left in the press keeps brewing and turns bitter.</item>
+        <item>Leave the last sip. Fine grounds settle there.</item>
+    </string-array>
+
+    <string name="aeropress">AeroPress</string>
+    <string name="aeropress_summary">One quick cup, easy to clean, good for travel.</string>
+    <string name="aeropress_grind">Medium-fine, like table salt</string>
+    <string name="aeropress_temperature">85–92 °C</string>
+    <string name="aeropress_time">2 min</string>
+    <string-array name="aeropress_prep">
+        <item>Rinse a paper filter in the cap and screw the cap on.</item>
+        <item>Stand it on a sturdy cup, add the coffee, and set the scale to zero.</item>
+    </string-array>
+    <string name="aeropress_pour">Pour in all the water.</string>
+    <string name="aeropress_steep">Stir a few times, fit the plunger to stop the dripping, and wait.</string>
+    <string name="aeropress_press">Press down slowly. Stop when you hear a hiss.</string>
+    <string-array name="aeropress_finish">
+        <item>Unscrew the cap, push the puck into the bin, and rinse.</item>
+    </string-array>
+
+    <string name="moka_pot">Moka pot</string>
+    <string name="moka_pot_summary">Strong stovetop coffee, good for mixing with milk.</string>
+    <string name="moka_pot_grind">Fine, slightly coarser than espresso</string>
+    <string name="moka_pot_temperature">Start with hot water</string>
+    <string name="moka_pot_time">About 5 min</string>
+    <string-array name="moka_pot_prep">
+        <item>Fill the base with hot water to just below the safety valve.</item>
+        <item>Fill the basket with coffee and level it. Do not press it down.</item>
+        <item>Hold the hot base with a towel and screw the top on tightly.</item>
+        <item>Set it on low heat with the lid open.</item>
+        <item>Take it off the heat when the flow turns pale and starts to gurgle.</item>
+    </string-array>
+    <string-array name="moka_pot_finish">
+        <item>Pour it right away.</item>
+        <item>Let the pot cool fully before opening it. Rinse with water only and dry it.</item>
+    </string-array>
+    <string name="moka_pot_note">The pot size sets the amount. Match the slider to your basket.</string>
+
+    <string name="espresso">Espresso</string>
+    <string name="espresso_summary">A short, intense shot from a machine. The base for lattes.</string>
+    <string name="espresso_grind">Very fine, like powdered sugar</string>
+    <string name="espresso_temperature">92–94 °C</string>
+    <string name="espresso_time">25–30 s</string>
+    <string-array name="espresso_prep">
+        <item>Heat up the machine with the portafilter in place.</item>
+        <item>Add the ground coffee, spread it evenly, and tamp it level.</item>
+        <item>Run a little water through the group head, then lock the portafilter in.</item>
+        <item>Put a cup on the scale and set it to zero.</item>
+    </string-array>
+    <string name="espresso_first_drops">Start the shot and watch for the first drops.</string>
+    <string name="espresso_flow">Stop the shot and the timer when the cup reaches the target weight.</string>
+    <string-array name="espresso_finish">
+        <item>If the timer stopped before 20 seconds, grind finer. If it ran past 35, grind coarser.</item>
+    </string-array>
+
+    <string name="cold_brew">Cold brew</string>
+    <string name="cold_brew_summary">Smooth concentrate that steeps overnight in the fridge.</string>
+    <string name="cold_brew_grind">Coarse, like sea salt</string>
+    <string name="cold_brew_temperature">Cold water</string>
+    <string name="cold_brew_time">12–18 hours</string>
+    <string-array name="cold_brew_prep">
+        <item>Put the ground coffee in a clean jar.</item>
+        <item>Add the cold water and stir until all the grounds are wet.</item>
+        <item>Cover it and leave it in the fridge for 12 to 18 hours.</item>
+    </string-array>
+    <string-array name="cold_brew_finish">
+        <item>Strain it through a sieve, then through a paper filter.</item>
+        <item>Mix one part concentrate with one part water or milk.</item>
+        <item>Keep the rest sealed in the fridge and finish it within a week.</item>
+    </string-array>
+    <string name="cold_brew_note">This is a concentrate, so it carries a lot of caffeine. Dilute it before drinking.</string>
+
+    <string name="fix_taste">When the taste is off</string>
+    <string-array name="fix_taste_items">
+        <item>Sour and thin: grind finer, use hotter water, or brew longer.</item>
+        <item>Bitter and harsh: grind coarser, use cooler water, or brew for less time.</item>
+        <item>Tastes good but weak: use more coffee.</item>
+        <item>Change one thing at a time so you know what worked.</item>
+    </string-array>
+    <string name="good_to_know">Good to know</string>
+    <string-array name="good_to_know_items">
+        <item>Grind right before brewing. Ground coffee loses its aroma quickly.</item>
+        <item>Keep beans airtight, away from light, heat, and damp. Freeze small portions of anything you will not use within a month.</item>
+        <item>Use filtered water with no smell.</item>
+        <item>Caffeine advice differs by country. Korea’s Ministry of Food and Drug Safety advises up to 400 mg a day for adults and 300 mg during pregnancy.</item>
+        <item>Europe’s food safety authority (EFSA) and American obstetricians (ACOG) advise at most 200 mg a day during pregnancy. If in doubt, ask a doctor.</item>
+    </string-array>
+
+    <string name="about">About this app</string>
+    <string name="about_privacy">Coffee Guide collects no data. It has no accounts, ads, or tracking, and its timers and alerts stay on this device.</string>
+    <string name="about_trademark">AeroPress is a trademark of AeroPress, Inc. This app is not connected with the company.</string>
+    <string name="licenses">Open-source licenses</string>
+    <string name="licenses_intro">Coffee Guide is built with these open-source projects.</string>
+    <string name="show_license">Show license</string>
+    <string name="runtime_licenses">The full license and notices come with the app, in the runtime/legal folder.</string>
+    <string name="close">Close</string>
+
+    <string name="all">All</string>
+    <string name="drinks">Drinks</string>
+    <string name="desserts">Desserts</string>
+    <string name="leftovers">Leftovers</string>
+    <string name="you_need">You need</string>
+    <string name="how_to">How to</string>
+    <string name="show_details">Show how</string>
+    <string name="hide_details">Hide</string>
+
+    <string name="latte">Caffè latte</string>
+    <string name="latte_summary">Espresso softened with steamed milk.</string>
+    <string-array name="latte_items">
+        <item>Espresso or moka pot coffee, 60 ml</item>
+        <item>Milk, 180 ml</item>
+    </string-array>
+    <string-array name="latte_steps">
+        <item>Heat the milk to 60–65 °C. Do not let it boil.</item>
+        <item>Froth it lightly with a frother or a French press.</item>
+        <item>Pour the milk slowly into the coffee, foam last.</item>
+    </string-array>
+
+    <string name="iced_americano">Iced americano</string>
+    <string name="iced_americano_summary">Espresso over ice and cold water.</string>
+    <string-array name="iced_americano_items">
+        <item>Espresso or moka pot coffee, 60 ml</item>
+        <item>Cold water, 150 ml</item>
+        <item>Ice, a full glass</item>
+    </string-array>
+    <string-array name="iced_americano_steps">
+        <item>Fill the glass with ice and add the water.</item>
+        <item>Pour the coffee on top and stir.</item>
+    </string-array>
+
+    <string name="cafe_au_lait">Café au lait</string>
+    <string name="cafe_au_lait_summary">Milky coffee without a machine.</string>
+    <string-array name="cafe_au_lait_items">
+        <item>Strong French press or pour over coffee, 120 ml</item>
+        <item>Milk, 120 ml</item>
+    </string-array>
+    <string-array name="cafe_au_lait_steps">
+        <item>Brew the coffee on the Strong setting.</item>
+        <item>Warm the milk until it steams.</item>
+        <item>Pour both into the cup together.</item>
+    </string-array>
+
+    <string name="coffee_tonic">Cold brew tonic</string>
+    <string name="coffee_tonic_summary">Bittersweet, fizzy, and good in summer.</string>
+    <string-array name="coffee_tonic_items">
+        <item>Cold brew concentrate, 60 ml</item>
+        <item>Tonic water, 150 ml</item>
+        <item>Ice and a slice of orange or lemon</item>
+    </string-array>
+    <string-array name="coffee_tonic_steps">
+        <item>Fill the glass with ice and pour in the tonic water.</item>
+        <item>Add the cold brew slowly. It foams up if you rush.</item>
+        <item>Top with the citrus slice.</item>
+    </string-array>
+
+    <string name="affogato">Affogato</string>
+    <string name="affogato_summary">Hot espresso over ice cream. Two ingredients.</string>
+    <string-array name="affogato_items">
+        <item>Vanilla ice cream, 1 scoop</item>
+        <item>Espresso or moka pot coffee, 30 ml</item>
+    </string-array>
+    <string-array name="affogato_steps">
+        <item>Chill the bowl and put the ice cream in it.</item>
+        <item>Pour the hot coffee over it and eat right away.</item>
+    </string-array>
+
+    <string name="coffee_jelly">Coffee jelly</string>
+    <string name="coffee_jelly_summary">A light dessert that uses up a pot of coffee.</string>
+    <string-array name="coffee_jelly_items">
+        <item>Hot coffee, 400 ml</item>
+        <item>Powdered gelatin, 8 g</item>
+        <item>Cold water, 40 ml</item>
+        <item>Sugar, 30 g</item>
+        <item>Cream or milk to serve</item>
+    </string-array>
+    <string-array name="coffee_jelly_steps">
+        <item>Sprinkle the gelatin over the cold water and leave it for 5 minutes.</item>
+        <item>Stir the gelatin and sugar into the hot coffee until dissolved. Do not boil it.</item>
+        <item>Pour it into a dish and chill for at least 4 hours.</item>
+        <item>Cut it into cubes and serve with cream.</item>
+    </string-array>
+
+    <string name="coffee_ice">Coffee ice cubes</string>
+    <string name="coffee_ice_summary">Freeze leftover coffee so iced drinks do not turn watery.</string>
+    <string-array name="coffee_ice_items">
+        <item>Leftover black coffee from the same day</item>
+        <item>Ice cube tray</item>
+    </string-array>
+    <string-array name="coffee_ice_steps">
+        <item>Let the coffee cool, pour it into the tray, and freeze it.</item>
+        <item>Drop the cubes into milk or iced coffee.</item>
+    </string-array>
+
+    <string name="deodorizer">Fridge deodorizer</string>
+    <string name="deodorizer_summary">Dried grounds help with smells in the fridge or shoe cabinet.</string>
+    <string-array name="deodorizer_items">
+        <item>Used coffee grounds</item>
+        <item>Tray and an open bowl or cloth bag</item>
+    </string-array>
+    <string-array name="deodorizer_steps">
+        <item>Spread the grounds thinly on a tray and dry them in the sun for 2 or 3 days.</item>
+        <item>When they feel completely dry, put them in the bowl or bag.</item>
+        <item>Replace them every two weeks.</item>
+    </string-array>
+    <string name="deodorizer_note">Damp grounds go mouldy. If you see any mould, throw them away.</string>
+
+    <string name="scrub">Pan scrub</string>
+    <string name="scrub_summary">Damp grounds lift grease before you wash the pan.</string>
+    <string-array name="scrub_items">
+        <item>Damp used grounds, 1 tablespoon</item>
+        <item>Sponge</item>
+    </string-array>
+    <string-array name="scrub_steps">
+        <item>Rub the grounds over the greasy pan.</item>
+        <item>Wipe them into the bin with a paper towel.</item>
+        <item>Wash the pan with dish soap as usual.</item>
+    </string-array>
+    <string name="scrub_note">Grounds can scratch non-stick coatings and clog drains. Use them on bare steel only, and keep them out of the sink.</string>
+
+    <string name="compost">Compost</string>
+    <string name="compost_summary">Mix grounds into a compost pile, not straight into pots.</string>
+    <string-array name="compost_items">
+        <item>Used grounds and paper filters</item>
+        <item>Dry leaves and other plant scraps</item>
+    </string-array>
+    <string-array name="compost_steps">
+        <item>Add the grounds to the pile, up to 20% of its volume.</item>
+        <item>Mix them in well with the dry leaves.</item>
+        <item>Use the compost once it has fully broken down.</item>
+    </string-array>
+    <string name="compost_note">Too many grounds can harm plants, so keep to the 20% limit.</string>
+</resources>

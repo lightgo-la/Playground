@@ -1,0 +1,4 @@
+# The Unix start script needs LF and the Windows one CRLF, whatever each clone's Git settings are.
+/gradlew        text eol=lf
+*.bat           text eol=crlf
+*.jar           binary

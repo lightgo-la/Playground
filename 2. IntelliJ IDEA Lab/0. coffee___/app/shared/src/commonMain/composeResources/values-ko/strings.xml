@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">커피 가이드</string>
+    <string name="tab_brew">사용법</string>
+    <string name="tab_uses">활용</string>
+    <string name="back_to_list">← 전체 방법</string>
+
+    <string name="grind">분쇄도</string>
+    <string name="temperature">물 온도</string>
+    <string name="time">시간</string>
+    <string name="amount">양</string>
+    <string name="coffee">원두</string>
+    <string name="water">물</string>
+    <string name="espresso_yield">추출할 양</string>
+    <string name="grams">%1$d g</string>
+    <string name="millilitres">%1$d ml</string>
+    <string name="mild">연하게</string>
+    <string name="regular">보통</string>
+    <string name="strong">진하게</string>
+
+    <string name="get_ready">준비</string>
+    <string name="with_timer">타이머에 맞춰 내리기</string>
+    <string name="finish_up">마무리</string>
+    <string name="steps">순서</string>
+    <string name="start">시작</string>
+    <string name="pause">멈춤</string>
+    <string name="resume">계속</string>
+    <string name="reset">처음부터</string>
+    <string name="timer_done">완료</string>
+    <string name="step_alerts">단계마다 소리로 알림</string>
+    <string name="up_to">%1$s까지</string>
+
+    <string name="drip_bag">드립백</string>
+    <string name="drip_bag_summary">컵과 뜨거운 물만 있으면 됩니다. 처음이라면 여기부터.</string>
+    <string name="drip_bag_grind">갈아 둔 제품</string>
+    <string name="drip_bag_temperature">90–93 °C</string>
+    <string name="drip_bag_time">2분</string>
+    <string-array name="drip_bag_prep">
+        <item>절취선을 따라 뜯고 걸이를 펴서 컵에 겁니다.</item>
+        <item>살살 흔들어 가루를 평평하게 고릅니다.</item>
+    </string-array>
+    <string name="drip_bag_bloom">가루가 모두 젖을 만큼만 붓고 기다립니다.</string>
+    <string name="drip_bag_pour_1">가운데에 천천히 붓습니다.</string>
+    <string name="drip_bag_pour_2">물이 조금 내려가면 나머지를 붓습니다.</string>
+    <string name="drip_bag_drain">물이 다 빠질 때까지 둡니다.</string>
+    <string-array name="drip_bag_finish">
+        <item>물이 빠지면 바로 걷어 냅니다. 커피에 잠긴 채 두면 떫어집니다.</item>
+    </string-array>
+
+    <string name="pour_over">핸드드립</string>
+    <string name="pour_over_summary">깔끔하고 향이 좋습니다. 종이 필터에 물을 나눠 붓습니다.</string>
+    <string name="pour_over_grind">중간보다 조금 가늘게 (고운 소금)</string>
+    <string name="pour_over_temperature">92–94 °C</string>
+    <string name="pour_over_time">3분</string>
+    <string-array name="pour_over_prep">
+        <item>필터를 접어 드리퍼에 끼우고 뜨거운 물로 적신 뒤, 그 물은 버립니다.</item>
+        <item>간 원두를 넣고 평평하게 고릅니다.</item>
+        <item>서버와 드리퍼를 저울에 올리고 0으로 맞춥니다.</item>
+    </string-array>
+    <string name="pour_over_bloom">뜸 들이기: 가루를 모두 적시고 부풀 때까지 기다립니다.</string>
+    <string name="pour_over_pour_1">가운데에서 바깥으로 천천히 원을 그리며 붓습니다.</string>
+    <string name="pour_over_pour_2">같은 방법으로 나머지를 붓습니다.</string>
+    <string name="pour_over_drain">물이 다 빠질 때까지 둡니다.</string>
+    <string-array name="pour_over_finish">
+        <item>드리퍼를 치우고 서버를 살짝 돌려 커피를 섞습니다.</item>
+    </string-array>
+
+    <string name="french_press">프렌치프레스</string>
+    <string name="french_press_summary">묵직하고 실패가 적습니다. 담그고, 누르고, 따르면 끝.</string>
+    <string name="french_press_grind">굵게 (굵은소금)</string>
+    <string name="french_press_temperature">93–96 °C</string>
+    <string name="french_press_time">4분 30초</string>
+    <string-array name="french_press_prep">
+        <item>뜨거운 물로 프레스를 데운 뒤 비웁니다.</item>
+        <item>간 원두를 넣고 저울을 0으로 맞춥니다.</item>
+    </string-array>
+    <string name="french_press_pour">물을 모두 붓고 가볍게 젓습니다.</string>
+    <string name="french_press_steep">누름대를 올린 채 뚜껑을 덮고 기다립니다.</string>
+    <string name="french_press_press">누름대를 천천히 끝까지 내립니다.</string>
+    <string-array name="french_press_finish">
+        <item>바로 모두 따라 냅니다. 프레스에 남겨 두면 계속 우러나 써집니다.</item>
+        <item>마지막 한 모금은 남깁니다. 고운 가루가 가라앉아 있습니다.</item>
+    </string-array>
+
+    <string name="aeropress">에어로프레스</string>
+    <string name="aeropress_summary">한 잔을 빠르게. 씻기 쉬워 여행용으로도 좋습니다.</string>
+    <string name="aeropress_grind">중간보다 조금 가늘게 (고운 소금)</string>
+    <string name="aeropress_temperature">85–92 °C</string>
+    <string name="aeropress_time">2분</string>
+    <string-array name="aeropress_prep">
+        <item>캡에 종이 필터를 넣고 물로 적신 뒤 돌려 끼웁니다.</item>
+        <item>튼튼한 컵 위에 세우고 원두를 넣은 다음 저울을 0으로 맞춥니다.</item>
+    </string-array>
+    <string name="aeropress_pour">물을 모두 붓습니다.</string>
+    <string name="aeropress_steep">몇 번 젓고, 누름대를 끼워 물이 새지 않게 한 뒤 기다립니다.</string>
+    <string name="aeropress_press">천천히 누르다가 바람 빠지는 소리가 나면 멈춥니다.</string>
+    <string-array name="aeropress_finish">
+        <item>캡을 열어 커피 찌꺼기를 밀어 버리고 헹굽니다.</item>
+    </string-array>
+
+    <string name="moka_pot">모카포트</string>
+    <string name="moka_pot_summary">불에 올려 만드는 진한 커피. 우유와 잘 어울립니다.</string>
+    <string name="moka_pot_grind">가늘게 (에스프레소보다 조금 굵게)</string>
+    <string name="moka_pot_temperature">뜨거운 물로 시작</string>
+    <string name="moka_pot_time">약 5분</string>
+    <string-array name="moka_pot_prep">
+        <item>아래 통에 뜨거운 물을 안전밸브 바로 아래까지 채웁니다.</item>
+        <item>바스켓에 원두를 채우고 평평하게 고릅니다. 누르지 않습니다.</item>
+        <item>뜨거운 아래 통을 행주로 잡고 위 통을 단단히 돌려 끼웁니다.</item>
+        <item>뚜껑을 연 채 약한 불에 올립니다.</item>
+        <item>커피 색이 옅어지고 보글거리는 소리가 나면 불에서 내립니다.</item>
+    </string-array>
+    <string-array name="moka_pot_finish">
+        <item>바로 따릅니다.</item>
+        <item>완전히 식힌 뒤에 엽니다. 물로만 헹구고 말립니다.</item>
+    </string-array>
+    <string name="moka_pot_note">양은 포트 크기가 정합니다. 가진 바스켓에 들어가는 양으로 맞추세요.</string>
+
+    <string name="espresso">에스프레소</string>
+    <string name="espresso_summary">머신으로 짧고 진하게. 라테의 바탕이 됩니다.</string>
+    <string name="espresso_grind">아주 가늘게 (슈거파우더)</string>
+    <string name="espresso_temperature">92–94 °C</string>
+    <string name="espresso_time">25–30초</string>
+    <string-array name="espresso_prep">
+        <item>포타필터를 끼운 채 머신을 충분히 예열합니다.</item>
+        <item>간 원두를 담아 고르게 펴고 수평으로 눌러 다집니다.</item>
+        <item>머신에서 물을 잠깐 흘려 버린 뒤 포타필터를 끼웁니다.</item>
+        <item>저울에 컵을 올리고 0으로 맞춥니다.</item>
+    </string-array>
+    <string name="espresso_first_drops">추출을 시작하고 첫 방울을 기다립니다.</string>
+    <string name="espresso_flow">컵이 목표 무게가 되면 추출과 타이머를 함께 멈춥니다.</string>
+    <string-array name="espresso_finish">
+        <item>타이머가 20초 전에 멈췄다면 더 가늘게, 35초를 넘겼다면 더 굵게 갑니다.</item>
+    </string-array>
+
+    <string name="cold_brew">콜드브루</string>
+    <string name="cold_brew_summary">냉장고에서 하룻밤 우리는 부드러운 원액입니다.</string>
+    <string name="cold_brew_grind">굵게 (굵은소금)</string>
+    <string name="cold_brew_temperature">찬물</string>
+    <string name="cold_brew_time">12–18시간</string>
+    <string-array name="cold_brew_prep">
+        <item>깨끗한 병에 간 원두를 넣습니다.</item>
+        <item>찬물을 붓고 가루가 모두 젖도록 젓습니다.</item>
+        <item>뚜껑을 덮어 냉장고에 12~18시간 둡니다.</item>
+    </string-array>
+    <string-array name="cold_brew_finish">
+        <item>체에 거른 뒤 종이 필터로 한 번 더 거릅니다.</item>
+        <item>원액과 물(또는 우유)을 1:1로 섞어 마십니다.</item>
+        <item>남은 원액은 밀폐해 냉장하고 일주일 안에 마십니다.</item>
+    </string-array>
+    <string name="cold_brew_note">원액이라 카페인이 많습니다. 꼭 희석해서 드세요.</string>
+
+    <string name="fix_taste">맛이 어긋날 때</string>
+    <string-array name="fix_taste_items">
+        <item>시고 묽다: 더 가늘게 갈거나, 물을 더 뜨겁게 하거나, 더 오래 내립니다.</item>
+        <item>쓰고 떫다: 더 굵게 갈거나, 물 온도를 낮추거나, 더 짧게 내립니다.</item>
+        <item>맛은 좋은데 연하다: 원두를 늘립니다.</item>
+        <item>한 번에 하나만 바꿔야 무엇이 효과가 있었는지 알 수 있습니다.</item>
+    </string-array>
+    <string name="good_to_know">알아 두면 좋은 것</string>
+    <string-array name="good_to_know_items">
+        <item>원두는 내리기 직전에 갑니다. 갈아 두면 향이 금방 날아갑니다.</item>
+        <item>원두는 밀폐해서 빛, 열, 습기를 피해 둡니다. 한 달 안에 못 마실 양은 조금씩 나눠 냉동합니다.</item>
+        <item>냄새가 없는 정수물을 씁니다.</item>
+        <item>카페인 권고량은 나라마다 다릅니다. 식품의약품안전처는 하루 성인 400 mg 이하, 임산부 300 mg 이하를 권고합니다.</item>
+        <item>유럽식품안전청(EFSA)과 미국산부인과학회(ACOG)는 임신 중 하루 200 mg 이하를 권고합니다. 잘 모르겠다면 의사와 상담하세요.</item>
+    </string-array>
+
+    <string name="about">앱 정보</string>
+    <string name="about_privacy">커피 가이드는 어떤 정보도 모으지 않습니다. 계정, 광고, 추적이 없고 타이머와 알림은 이 기기 안에서만 동작합니다.</string>
+    <string name="about_trademark">AeroPress는 AeroPress, Inc.의 상표입니다. 이 앱은 해당 회사와 관련이 없습니다.</string>
+    <string name="licenses">오픈소스 라이선스</string>
+    <string name="licenses_intro">커피 가이드는 아래 오픈소스 프로젝트로 만들었습니다.</string>
+    <string name="show_license">라이선스 보기</string>
+    <string name="runtime_licenses">라이선스 전문과 고지는 앱과 함께 runtime/legal 폴더에 들어 있습니다.</string>
+    <string name="close">닫기</string>
+
+    <string name="all">전체</string>
+    <string name="drinks">음료</string>
+    <string name="desserts">디저트</string>
+    <string name="leftovers">남은 커피·찌꺼기</string>
+    <string name="you_need">준비물</string>
+    <string name="how_to">만드는 법</string>
+    <string name="show_details">방법 보기</string>
+    <string name="hide_details">접기</string>
+
+    <string name="latte">카페라테</string>
+    <string name="latte_summary">에스프레소에 데운 우유를 더해 부드럽게.</string>
+    <string-array name="latte_items">
+        <item>에스프레소 또는 모카포트 커피 60 ml</item>
+        <item>우유 180 ml</item>
+    </string-array>
+    <string-array name="latte_steps">
+        <item>우유를 60–65 °C로 데웁니다. 끓이지 않습니다.</item>
+        <item>거품기나 프렌치프레스로 가볍게 거품을 냅니다.</item>
+        <item>커피에 우유를 천천히 붓고 거품을 마지막에 올립니다.</item>
+    </string-array>
+
+    <string name="iced_americano">아이스 아메리카노</string>
+    <string name="iced_americano_summary">얼음과 찬물에 에스프레소를 부어 시원하게.</string>
+    <string-array name="iced_americano_items">
+        <item>에스프레소 또는 모카포트 커피 60 ml</item>
+        <item>찬물 150 ml</item>
+        <item>얼음 한 컵 가득</item>
+    </string-array>
+    <string-array name="iced_americano_steps">
+        <item>잔에 얼음을 채우고 물을 붓습니다.</item>
+        <item>커피를 위에 붓고 젓습니다.</item>
+    </string-array>
+
+    <string name="cafe_au_lait">카페오레</string>
+    <string name="cafe_au_lait_summary">머신 없이 만드는 우유 커피.</string>
+    <string-array name="cafe_au_lait_items">
+        <item>진한 프렌치프레스 또는 핸드드립 커피 120 ml</item>
+        <item>우유 120 ml</item>
+    </string-array>
+    <string-array name="cafe_au_lait_steps">
+        <item>커피를 ‘진하게’로 내립니다.</item>
+        <item>우유를 김이 날 때까지 데웁니다.</item>
+        <item>둘을 함께 컵에 붓습니다.</item>
+    </string-array>
+
+    <string name="coffee_tonic">콜드브루 토닉</string>
+    <string name="coffee_tonic_summary">쌉쌀하고 톡 쏘는 여름 음료.</string>
+    <string-array name="coffee_tonic_items">
+        <item>콜드브루 원액 60 ml</item>
+        <item>토닉워터 150 ml</item>
+        <item>얼음, 오렌지나 레몬 한 조각</item>
+    </string-array>
+    <string-array name="coffee_tonic_steps">
+        <item>잔에 얼음을 채우고 토닉워터를 붓습니다.</item>
+        <item>콜드브루를 천천히 붓습니다. 급하게 부으면 거품이 넘칩니다.</item>
+        <item>과일 조각을 올립니다.</item>
+    </string-array>
+
+    <string name="affogato">아포가토</string>
+    <string name="affogato_summary">아이스크림에 뜨거운 에스프레소. 재료는 두 가지뿐.</string>
+    <string-array name="affogato_items">
+        <item>바닐라 아이스크림 1스쿱</item>
+        <item>에스프레소 또는 모카포트 커피 30 ml</item>
+    </string-array>
+    <string-array name="affogato_steps">
+        <item>차갑게 식힌 그릇에 아이스크림을 담습니다.</item>
+        <item>뜨거운 커피를 붓고 바로 먹습니다.</item>
+    </string-array>
+
+    <string name="coffee_jelly">커피 젤리</string>
+    <string name="coffee_jelly_summary">커피를 넉넉히 내린 날 만들기 좋은 가벼운 디저트.</string>
+    <string-array name="coffee_jelly_items">
+        <item>뜨거운 커피 400 ml</item>
+        <item>가루 젤라틴 8 g</item>
+        <item>찬물 40 ml</item>
+        <item>설탕 30 g</item>
+        <item>곁들일 크림이나 우유</item>
+    </string-array>
+    <string-array name="coffee_jelly_steps">
+        <item>찬물에 젤라틴을 뿌리고 5분간 불립니다.</item>
+        <item>뜨거운 커피에 젤라틴과 설탕을 넣고 녹을 때까지 젓습니다. 끓이지 않습니다.</item>
+        <item>그릇에 부어 냉장고에서 4시간 이상 굳힙니다.</item>
+        <item>네모나게 썰어 크림을 곁들입니다.</item>
+    </string-array>
+
+    <string name="coffee_ice">커피 얼음</string>
+    <string name="coffee_ice_summary">남은 커피를 얼리면 아이스 음료가 싱거워지지 않습니다.</string>
+    <string-array name="coffee_ice_items">
+        <item>그날 내리고 남은 블랙커피</item>
+        <item>얼음 틀</item>
+    </string-array>
+    <string-array name="coffee_ice_steps">
+        <item>커피를 식혀 얼음 틀에 붓고 얼립니다.</item>
+        <item>우유나 아이스커피에 넣습니다.</item>
+    </string-array>
+
+    <string name="deodorizer">냉장고 탈취제</string>
+    <string name="deodorizer_summary">말린 찌꺼기는 냉장고나 신발장 냄새를 줄여 줍니다.</string>
+    <string-array name="deodorizer_items">
+        <item>커피 찌꺼기</item>
+        <item>쟁반, 뚜껑 없는 그릇이나 천 주머니</item>
+    </string-array>
+    <string-array name="deodorizer_steps">
+        <item>쟁반에 얇게 펴서 햇볕에 2~3일 말립니다.</item>
+        <item>완전히 마르면 그릇이나 주머니에 담아 넣어 둡니다.</item>
+        <item>2주마다 바꿔 줍니다.</item>
+    </string-array>
+    <string name="deodorizer_note">덜 마르면 곰팡이가 핍니다. 곰팡이가 보이면 버리세요.</string>
+
+    <string name="scrub">기름 묻은 팬 닦기</string>
+    <string name="scrub_summary">젖은 찌꺼기로 문지르면 설거지 전에 기름이 빠집니다.</string>
+    <string-array name="scrub_items">
+        <item>젖은 커피 찌꺼기 1큰술</item>
+        <item>수세미</item>
+    </string-array>
+    <string-array name="scrub_steps">
+        <item>기름 묻은 팬에 찌꺼기를 문지릅니다.</item>
+        <item>키친타월로 닦아 쓰레기통에 버립니다.</item>
+        <item>평소처럼 주방 세제로 씻습니다.</item>
+    </string-array>
+    <string name="scrub_note">코팅 팬은 긁히고 배수구는 막힐 수 있습니다. 코팅 없는 스테인리스 팬에만 쓰고, 싱크대에 흘려보내지 마세요.</string>
+
+    <string name="compost">퇴비 만들기</string>
+    <string name="compost_summary">화분에 바로 뿌리지 말고 퇴비 더미에 섞습니다.</string>
+    <string-array name="compost_items">
+        <item>커피 찌꺼기와 종이 필터</item>
+        <item>마른 잎과 채소 자투리</item>
+    </string-array>
+    <string-array name="compost_steps">
+        <item>찌꺼기를 전체 부피의 20%까지만 넣습니다.</item>
+        <item>마른 잎과 고루 섞습니다.</item>
+        <item>완전히 삭은 뒤에 사용합니다.</item>
+    </string-array>
+    <string name="compost_note">찌꺼기가 너무 많으면 식물에 해로울 수 있으니 20%를 넘기지 마세요.</string>
+</resources>
