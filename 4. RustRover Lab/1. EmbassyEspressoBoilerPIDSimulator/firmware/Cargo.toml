@@ -1,0 +1,13 @@
+[package]
+name = "boiler-firmware"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[dependencies]
+embassy-futures = "0.1"
+embassy-sync = "0.9"
+embassy-time = "0.5"
+embedded-hal = "1.0"
+embedded-hal-async = "1.0"
+log = { version = "0.4", default-features = false }

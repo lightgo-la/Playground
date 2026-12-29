@@ -1,0 +1,28 @@
+[package]
+name = "EmbassyEspressoBoilerPIDSimulator"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[workspace]
+members = ["firmware"]
+
+[dependencies]
+boiler-firmware = { path = "firmware" }
+critical-section = { version = "1.2", features = ["std"] }
+eframe = { version = "0.38.1", default-features = false, features = ["accesskit", "wayland", "wgpu", "x11"] }
+embassy-executor = { version = "0.10", features = ["trace"] }
+embassy-sync = "0.9"
+embassy-time = { version = "0.5", features = ["tick-hz-1_000_000"] }
+embassy-time-driver = "0.2"
+embassy-time-queue-utils = "0.3"
+embedded-hal = "1.0"
+embedded-hal-async = "1.0"
+log = { version = "0.4", features = ["std"] }
+
+[dev-dependencies]
+egui_kittest = { version = "0.38.1", features = ["eframe", "snapshot", "wgpu"] }
+
+[profile.release]
+lto = "thin"
+strip = true
